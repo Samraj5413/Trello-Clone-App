@@ -6,21 +6,13 @@ cd trello-clone-next-supabase
 npm install
 ```
 
-1. Copy `.env.example` to `.env.local` and fill in your Supabase & Clerk credentials.
-2. Start local Supabase emulation (optional):
-
-   ```bash
-   supabase start
-   supabase db push
-   ```
-
-3. Run the development server:
+1. Run the development server:
 
    ```bash
    npm run dev
    ```
 
-4. Open [http://localhost:3000](http://localhost:3000) in your browser.
+2. Open [http://localhost:3000](http://localhost:3000) in your browser.
 
 ---
 
